@@ -10,7 +10,7 @@
 ## 核心框架和引擎
 我们继续专注于NotionNext的质量和性能。我们计划通过NotionNext读取Notion数据的性能的优化、以及NotionNext打包成为Web项目的体积优化，提升NotionNext在SEO中的性能表现。
 
-对于核心框架，我们期望依托NextJS、TailWindCSS等脚手架不断优化代码的结构。
+对于核心框架，我们期望依托NextJS、TailWindCSS等脚手架不断优化代码的结构,逐步溢出package.json中非必要的组件，改为由各自的主题loadExternalResource异步引入。
 
 我们还在研究将图片、图标、字体等、以及Notion-React-X核心框架组件的优化，以更好地支持满足用户的网页体验。
 
